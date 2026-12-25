@@ -1,94 +1,72 @@
-<p align="center">
-  <img src="./assets/map.svg" width="100%" alt="Priyanshu Das, backend engineer. A metro map of my stack." />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" width="100%" alt="Priyanshu Das, backend and AI systems developer">
+</picture>
 
-<p align="center">
-  <a href="#about">About</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#stats">Stats</a> · <a href="#contact">Contact</a>
-</p>
+I build backends and AI systems: RAG pipelines, multi-agent workflows and real-time streaming APIs. I'm studying B.Tech CSE (AI/ML) at Brainware University (CGPA 9.05/10, graduating July 2027).
 
-<a name="about"></a>
-<img src="./assets/sign-about.svg" width="100%" alt="About" />
+[LinkedIn](https://linkedin.com/in/priyanshu-das-tech) · [LeetCode](https://leetcode.com/u/dasp98458) · [Email](mailto:dasp98458@gmail.com)
 
-I build **scalable AI backends**: RAG systems, vector search and real-time streaming. I like the part where a slow, manual process becomes a fast, reliable service.
+## Experience
 
-- 🎓 B.Tech CSE (AI/ML), Brainware University · CGPA 9.05 / 10 · graduating July 2027
-- 📍 Kolkata, West Bengal, India
-- 🔭 Building Ayur-IP and multi-agent systems
-- 🌱 Learning low-latency RAG, vector indexing and distributed caching
+**Software Engineering Intern (Backend), UnifyList** (Apr 2026 – Sep 2026)
 
-<a name="experience"></a>
-<img src="./assets/sign-work.svg" width="100%" alt="Experience" />
-
-<img src="./assets/journey.svg" width="100%" alt="App setup cut from 30 minutes to 3 minutes" />
-
-**Software Engineering Intern (Backend), UnifyList** · Apr 2026 – Sep 2026
-
-- Automated end-to-end app setup with an AI-driven Node.js microservice that triggers parameterized GraphQL mutations.
-- Prevented duplicate apps with a case-insensitive, paginated `listApp` check across 100+ accounts.
+- Cut app setup from 30 minutes to 3 with an AI-driven Node.js microservice that triggers parameterized GraphQL mutations.
+- Prevented duplicate apps with a case-insensitive, paginated `listApp` check supporting 100+ accounts.
 - Streamed live build status and logs to users over Server-Sent Events.
-- Wrote Jest / Supertest suites and documented the API in Postman.
+- Wrote Jest/Supertest test suites and Postman API documentation.
 
-<a name="projects"></a>
-<img src="./assets/sign-projects.svg" width="100%" alt="Projects" />
+## Featured projects
 
-<img src="./assets/route-ayur-ip.svg" width="100%" alt="Ayur-IP" />
+### Ayur-IP · [Code](https://github.com/Priyanshu-302/SIH-2K26) · [Live](https://ayur-ip.vercel.app/)
+AI LegalTech and patent intelligence platform.
+- Hybrid RAG over Qdrant for Ayurvedic and classical prior-art search.
+- Legal reasoning covering Sec 3(p)/3(e) and WIPO GRATK 2024.
+- Translation into 10+ Indic languages with Bhashini and local caching.
+- Generates IPO Form 25, NBA Form I/III and WIPO SDS.
 
-Hybrid RAG over Qdrant for Ayurvedic and classical prior-art search, multi-jurisdiction legal reasoning (Sec 3p/3e, WIPO GRATK 2024), 10+ Indic languages through Bhashini, and generated statutory forms (IPO Form 25, NBA Form I/III, WIPO SDS).
-[Code](https://github.com/Priyanshu-302/SIH-2K26) · [Live](https://ayur-ip.vercel.app/)
+`React` `Vite` `Node.js` `Qdrant` `Redis` `Groq` `Bhashini`
 
-<img src="./assets/route-devmesh.svg" width="100%" alt="DevMesh" />
+### DevMesh · [Code](https://github.com/Priyanshu-302/DevMesh) · [Live](https://dev-mesh-frontend.vercel.app/)
+Multi-agent code generation harness with Architect, Developer and QA agents.
+- State-graph pipeline with automatic retries, and exponential backoff with jitter for the Groq API.
+- Semantic codebase retrieval with ChromaDB and live telemetry over Socket.io.
 
-Architect, Developer and QA agents in a state graph with auto-retries, ChromaDB workspace retrieval, live telemetry over Socket.io, and exponential backoff with jitter for the Groq API.
-[Code](https://github.com/Priyanshu-302/DevMesh) · [Live](https://dev-mesh-frontend.vercel.app/)
+`Node.js` `Express` `MongoDB` `ChromaDB` `Socket.io` `Groq`
 
-<img src="./assets/route-securelink.svg" width="100%" alt="SecureLink" />
+### SecureLink · [Code](https://github.com/Priyanshu-302/securelink-url-shortener) · [Live](https://url-shortener-rouge-pi.vercel.app/)
+Passcode-protected, self-destructing links with bio pages and access analytics.
 
-Self-destructing links, custom bio landing pages and access analytics.
-[Code](https://github.com/Priyanshu-302/securelink-url-shortener) · [Live](https://url-shortener-rouge-pi.vercel.app/)
+`React` `Node.js` `MongoDB` `Tailwind`
 
-<a name="toolkit"></a>
-<img src="./assets/sign-tools.svg" width="100%" alt="Toolkit" />
+## Engineering stack
 
-| Line | Stops |
+| Area | Tools |
 | :-- | :-- |
-| 🔴 **AI** | RAG · Qdrant · ChromaDB · Groq · OpenAI · Bhashini |
-| 🔵 **Backend** | Node.js · Express · GraphQL · Redis · MongoDB · PostgreSQL · Socket.io |
-| 🟡 **Core and web** | C++ · Python · JavaScript · React · Tailwind CSS |
-| ⚪ **Ship it** | Git · Docker · Jest · Postman · Vercel |
+| AI and vector search | RAG, Qdrant, ChromaDB, Groq, Bhashini, OpenAI |
+| Backend and data | Node.js, Express, GraphQL, Socket.io, Redis, MongoDB, PostgreSQL |
+| Languages and frontend | C++20, Python, JavaScript, React, Tailwind CSS |
+| Tools and testing | Git, Docker, Postman, Jest, Vercel |
 
-<a name="stats"></a>
-<img src="./assets/sign-stats.svg" width="100%" alt="Stats" />
-
-**2026:** 1,168 commits (top 2%) · 105-day GitHub streak · 681 LeetCode problems (top 4%) · 145-day LeetCode streak
+## GitHub activity
 
 <p align="center">
-  <img width="49%" src="assets/stats.svg" alt="GitHub stats" />
-  <img width="49%" src="assets/streak.svg" alt="Streak" />
+  <img width="49%" src="assets/stats.svg" alt="GitHub statistics">
+  <img width="49%" src="assets/streak.svg" alt="GitHub contribution streak">
 </p>
-<p align="center"><img width="50%" src="assets/top-langs.svg" alt="Top languages" /></p>
+<p align="center"><img width="50%" src="assets/top-langs.svg" alt="Most used languages"></p>
+<img width="100%" src="assets/activity-graph.svg" alt="Contribution activity graph">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg" alt="Contribution snake animation">
+</picture>
 
 <details>
-  <summary><b>2026 Wrapped cards</b></summary>
-  <p align="center">
-    <img src="assets/git-wrapped-2026.jpg" alt="GitHub Wrapped 2026" width="46%" />
-    <img src="assets/leetcode-wrapped-2026.jpg" alt="LeetCode Wrapped 2026" width="46%" />
-  </p>
+<summary><b>2026 wrapped</b></summary>
+<p align="center">
+  <img width="46%" src="assets/git-wrapped-2026.jpg" alt="GitHub Wrapped 2026">
+  <img width="46%" src="assets/leetcode-wrapped-2026.jpg" alt="LeetCode Wrapped 2026">
+</p>
 </details>
-
-<p align="center"><img src="assets/activity-graph.svg" width="100%" alt="Contribution graph" /></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%" />
-  </picture>
-</p>
-
-<a name="contact"></a>
-<img src="./assets/sign-contact.svg" width="100%" alt="Contact" />
-
-<img src="./assets/terminus.svg" width="100%" alt="End of the line. Get in touch." />
-
-<p align="center">
-  <a href="mailto:dasp98458@gmail.com">Email</a> · <a href="https://linkedin.com/in/priyanshu-das-tech">LinkedIn</a> · <a href="https://leetcode.com/u/dasp98458">LeetCode</a> · <a href="https://github.com/Priyanshu-302">GitHub</a>
-</p>
