@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" width="100%" alt="Priyanshu Das, backend and AI systems developer">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
+  <img src="./assets/dark.svg" width="100%" alt="Priyanshu Das, backend and AI systems developer">
 </picture>
 
 I build backends and AI systems: RAG pipelines, multi-agent workflows and real-time streaming APIs. I'm studying B.Tech CSE (AI/ML) at Brainware University (CGPA 9.05/10, graduating July 2027).
