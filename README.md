@@ -21,8 +21,7 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="wave" />
- Hey there! I'm Priyanshu Das
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="wave" /> Hey there! I'm Priyanshu Das
 
 ```js
 const priyanshu = {
