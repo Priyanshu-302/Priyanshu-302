@@ -5,18 +5,12 @@
 </div>
   
 <div align="center">
-  <a href="[https://github.com/DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)">
-    <img src="[https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=FF0055&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=700&amp;height=50&amp;lines=%F0%9F%9A%80+Architecting+Scalable+AI+%26+RAG+Systems;%E2%9A%A1+High-Performance+Backends+%7C+Node.js+%7C+C%2B%2B;%F0%9F%A4%96+Multi-Agent+Orchestration+%7C+Groq+%26+Qdrant;%F0%9F%8F%86+1928%2B+LeetCode+Rating+%7C+681+Problems;%F0%9F%92%A1+Low-Latency+Streaming+%26+Distributed+APIs](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=FF0055&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=700&amp;height=50&amp;lines=%F0%9F%9A%80+Architecting+Scalable+AI+%26+RAG+Systems;%E2%9A%A1+High-Performance+Backends+%7C+Node.js+%7C+C%2B%2B;%F0%9F%A4%96+Multi-Agent+Orchestration+%7C+Groq+%26+Qdrant;%F0%9F%8F%86+1928%2B+LeetCode+Rating+%7C+681+Problems;%F0%9F%92%A1+Low-Latency+Streaming+%26+Distributed+APIs)" alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=FF0055&center=true&vCenter=true&repeat=true&width=700&height=50&lines=%F0%9F%9A%80+Architecting+Scalable+AI+%26+RAG+Systems;%E2%9A%A1+High-Performance+Backends+%7C+Node.js+%7C+C%2B%2B;%F0%9F%A4%96+Multi-Agent+Orchestration+%7C+Groq+%26+Qdrant;%F0%9F%8F%86+1928%2B+LeetCode+Rating+%7C+681+Problems;%F0%9F%92%A1+Low-Latency+Streaming+%26+Distributed+APIs" alt="Typing SVG" />
   </a>
 </div>
+
+<br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Priyanshu-302&style=for-the-badge&color=FF0055&label=PROFILE+VIEWS)](https://github.com/Priyanshu-302)
 [![GitHub followers](https://img.shields.io/github/followers/Priyanshu-302?style=for-the-badge&color=FF6B00&labelColor=0d1117&label=FOLLOWERS)](https://github.com/Priyanshu-302?tab=followers)
