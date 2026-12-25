@@ -5,8 +5,8 @@
 </div>
   
 <div align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=FF0055&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=700&amp;height=50&amp;lines=%F0%9F%9A%80+Architecting+Scalable+AI+%26+RAG+Systems;%E2%9A%A1+High-Performance+Backends+%7C+Node.js+%7C+C%2B%2B;%F0%9F%A4%96+Multi-Agent+Orchestration+%7C+Groq+%26+Qdrant;%F0%9F%8F%86+1835%2B+LeetCode+Rating+%7C+500%2B+Problems;%F0%9F%92%A1+Low-Latency+Streaming+%26+Distributed+APIs" alt="Typing SVG" />
+  <a href="[https://github.com/DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)">
+    <img src="[https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=FF0055&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=700&amp;height=50&amp;lines=%F0%9F%9A%80+Architecting+Scalable+AI+%26+RAG+Systems;%E2%9A%A1+High-Performance+Backends+%7C+Node.js+%7C+C%2B%2B;%F0%9F%A4%96+Multi-Agent+Orchestration+%7C+Groq+%26+Qdrant;%F0%9F%8F%86+1928%2B+LeetCode+Rating+%7C+681+Problems;%F0%9F%92%A1+Low-Latency+Streaming+%26+Distributed+APIs](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=FF0055&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=700&amp;height=50&amp;lines=%F0%9F%9A%80+Architecting+Scalable+AI+%26+RAG+Systems;%E2%9A%A1+High-Performance+Backends+%7C+Node.js+%7C+C%2B%2B;%F0%9F%A4%96+Multi-Agent+Orchestration+%7C+Groq+%26+Qdrant;%F0%9F%8F%86+1928%2B+LeetCode+Rating+%7C+681+Problems;%F0%9F%92%A1+Low-Latency+Streaming+%26+Distributed+APIs)" alt="Typing SVG" />
   </a>
 </div>
 
@@ -16,14 +16,14 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Priyanshu-302&style=for-the-badge&color=FF0055&label=PROFILE+VIEWS)](https://github.com/Priyanshu-302)
 [![GitHub followers](https://img.shields.io/github/followers/Priyanshu-302?style=for-the-badge&color=FF6B00&labelColor=0d1117&label=FOLLOWERS)](https://github.com/Priyanshu-302?tab=followers)
-[![LeetCode Rating](https://img.shields.io/badge/LeetCode-1835%2B%20Contest-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0d1117)](https://leetcode.com/u/dasp98458)
+[![LeetCode Rating](https://img.shields.io/badge/LeetCode-1928%2B%20Contest-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0d1117)](https://leetcode.com/u/dasp98458)
 [![GitHub stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FPriyanshu-302%2FPriyanshu-302%2FHEAD%2Fassets%2Fstars.json&style=for-the-badge&labelColor=0d1117)](https://github.com/Priyanshu-302)
 
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="wave" /> Hey there! I'm Priyanshu Das
+## <img src="[https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)" width="28px" alt="wave" /> Hey there! I'm Priyanshu Das
 
 ```js
 const priyanshu = {
@@ -32,7 +32,7 @@ const priyanshu = {
   recentRole     : "Software Engineering Intern (Backend) @ UnifyList (Apr 2026 - Sep 2026)",
   location       : "Kolkata, West Bengal, India 🇮🇳",
   coreFocus      : ["Scalable AI Backends", "RAG Systems", "Vector Databases", "Real-Time Streaming"],
-  problemSolving : "1835+ Contest Rating on LeetCode | 600+ Algorithmic Problems Solved",
+  problemSolving : "1928+ Contest Rating on LeetCode | 681 Algorithmic Problems Solved",
   funFact        : "Code is like humor — when you have to explain it, it's bad 😄"
 };
 ```
@@ -114,6 +114,29 @@ const priyanshu = {
   <img width="50%" src="assets/top-langs.svg" alt="Top Languages" />
 </div>
 
+<br/>
+
+<div align="center">
+
+### ⚡ 2026 Wrapped
+
+![GitHub Commits](https://img.shields.io/badge/GitHub%20Commits-1%2C168%20(Top%202%25)-FF0055?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
+![GitHub Streak](https://img.shields.io/badge/GitHub%20Streak-105%20Days-FF6B00?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117)
+![LeetCode Solved](https://img.shields.io/badge/LeetCode-681%20Solved%20(Top%204%25)-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0d1117)
+![LeetCode Streak](https://img.shields.io/badge/LeetCode%20Streak-145%20Days-FF0055?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0d1117)
+
+</div>
+
+<details open>
+  <summary><b>🏆 View 2026 Bento Cards (GitHub & LeetCode)</b></summary>
+  <br />
+  <p align="center">
+    <img src="assets/git-wrapped-2026.jpg" alt="GitHub Wrapped 2026" width="46%" />
+    &nbsp;&nbsp;
+    <img src="assets/leetcode-wrapped-2026.jpg" alt="LeetCode Wrapped 2026" width="46%" />
+  </p>
+</details>
+
 ---
 
 ## 📈 Contribution Activity
@@ -128,9 +151,9 @@ const priyanshu = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake-dark.svg)" />
+    <source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg)" />
+    <img src="[https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake.svg)" alt="Snake Animation" width="100%" />
   </picture>
 </div>
 
@@ -151,7 +174,7 @@ const priyanshu = {
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
+<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" alt="Coding" />
 
 </div>
 
