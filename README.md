@@ -50,11 +50,25 @@
 ## GitHub activity
 
 <p align="center">
-  <img width="49%" src="assets/stats.svg" alt="GitHub statistics">
-  <img width="49%" src="assets/streak.svg" alt="GitHub contribution streak">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+    <img width="49%" src="./assets/stats-dark.svg" alt="GitHub statistics">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light.svg">
+    <img width="49%" src="./assets/streak-dark.svg" alt="GitHub contribution streak">
+  </picture>
 </p>
-<p align="center"><img width="50%" src="assets/top-langs.svg" alt="Most used languages"></p>
-<img width="100%" src="assets/activity-graph.svg" alt="Contribution activity graph">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg">
+  <img width="100%" src="./assets/top-langs-dark.svg" alt="Most used languages">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-graph-light.svg">
+  <img width="100%" src="./assets/activity-graph-dark.svg" alt="Contribution activity graph">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Priyanshu-302/Priyanshu-302/output/github-contribution-grid-snake-dark.svg">
@@ -64,7 +78,7 @@
 <details>
 <summary><b>2026 wrapped</b></summary>
 <p align="center">
-  <img width="46%" src="assets/git-wrapped-2026.jpg" alt="GitHub Wrapped 2026">
-  <img width="46%" src="assets/leetcode-wrapped-2026.jpg" alt="LeetCode Wrapped 2026">
+  <img width="46%" src="./assets/git-wrapped-2026.jpg" alt="GitHub Wrapped 2026">
+  <img width="46%" src="./assets/leetcode-wrapped-2026.jpg" alt="LeetCode Wrapped 2026">
 </p>
 </details>

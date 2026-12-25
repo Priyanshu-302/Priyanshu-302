@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="148" viewBox="0 0 1180 148" role="img" aria-label="Random dev quote" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2563EB"/><stop offset=".5" stop-color="#0E7490"/><stop offset="1" stop-color="#047857"/></linearGradient></defs>
+<rect x="2" y="2" width="1176" height="144" rx="20" fill="#FFFFFF" stroke="url(#g)" stroke-width="2"/>
+<path d="M2 54H1178" stroke="#CBD5E1"/><circle cx="32" cy="28" r="6" fill="#FF5F57"/><circle cx="54" cy="28" r="6" fill="#FEBC2E"/><circle cx="76" cy="28" r="6" fill="#28C840"/>
+<text x="104" y="34" font-size="16" fill="#475569">~/fortune</text>
+<rect x="2" y="53" width="160" height="2" fill="url(#g)"><animate attributeName="x" values="2;1018;2" dur="9s" repeatCount="indefinite"/></rect>
+<text x="590" y="96" font-size="20" font-weight="600" fill="#0F172A" text-anchor="middle">“Make it work, make it right, make it fast.”</text><text x="590" y="126" font-size="14" font-weight="400" fill="#2563EB" text-anchor="middle">— Kent Beck</text></svg>
