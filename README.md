@@ -5,9 +5,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://linkedin.com/in/priyanshu-das-tech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/dasp98458"><img src="https://img.shields.io/badge/LeetCode-B45309?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <a href="mailto:dasp98458@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/priyanshu-das-tech"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img src="./assets/btn-linkedin-dark.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
+  <a href="https://leetcode.com/u/dasp98458"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-leetcode-light.svg"><img src="./assets/btn-leetcode-dark.svg" height="36" alt="LeetCode"></picture></a>&nbsp;
+  <a href="mailto:dasp98458@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img src="./assets/btn-email-dark.svg" height="36" alt="Email"></picture></a>
 </p>
 
 <picture>
@@ -20,8 +20,8 @@
   <img src="./assets/ayurip-dark.svg" width="100%" alt="Ayur-IP: AI patent intelligence with hybrid RAG over Qdrant, legal reasoning and form generation">
 </picture>
 <p align="center">
-  <a href="https://github.com/Priyanshu-302/SIH-2K26"><img src="https://img.shields.io/badge/Source_code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"></a>
-  <a href="https://ayur-ip.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://github.com/Priyanshu-302/SIH-2K26"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-source-light.svg"><img src="./assets/btn-source-dark.svg" height="34" alt="Source code"></picture></a>&nbsp;
+  <a href="https://ayur-ip.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg"><img src="./assets/btn-demo-dark.svg" height="34" alt="Live demo"></picture></a>
 </p>
 
 <picture>
@@ -29,8 +29,8 @@
   <img src="./assets/devmesh-dark.svg" width="100%" alt="DevMesh: Architect, Developer and QA agents with auto-retries, ChromaDB and Socket.io">
 </picture>
 <p align="center">
-  <a href="https://github.com/Priyanshu-302/DevMesh"><img src="https://img.shields.io/badge/Source_code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"></a>
-  <a href="https://dev-mesh-frontend.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://github.com/Priyanshu-302/DevMesh"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-source-light.svg"><img src="./assets/btn-source-dark.svg" height="34" alt="Source code"></picture></a>&nbsp;
+  <a href="https://dev-mesh-frontend.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg"><img src="./assets/btn-demo-dark.svg" height="34" alt="Live demo"></picture></a>
 </p>
 
 <picture>
@@ -38,8 +38,8 @@
   <img src="./assets/securelink-dark.svg" width="100%" alt="SecureLink: passcode-protected expiring links with analytics">
 </picture>
 <p align="center">
-  <a href="https://github.com/Priyanshu-302/securelink-url-shortener"><img src="https://img.shields.io/badge/Source_code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"></a>
-  <a href="https://url-shortener-rouge-pi.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://github.com/Priyanshu-302/securelink-url-shortener"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-source-light.svg"><img src="./assets/btn-source-dark.svg" height="34" alt="Source code"></picture></a>&nbsp;
+  <a href="https://url-shortener-rouge-pi.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg"><img src="./assets/btn-demo-dark.svg" height="34" alt="Live demo"></picture></a>
 </p>
 
 <picture>

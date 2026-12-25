@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="36" viewBox="0 0 142 36" role="img" aria-label="Live demo" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A78BFA"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#10B981"/></linearGradient></defs>
+<rect x="1" y="1" width="140" height="34" rx="17" fill="#161B33" stroke="#A78BFA" stroke-width="1.7"/>
+<g transform="translate(22.50,9.50) scale(0.7083)"><path fill="none" stroke="#A78BFA" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8.5 7H17v8.5"/></g>
+<text x="47.50" y="22.5" font-size="13" font-weight="600" fill="#F8FAFC" letter-spacing="0.2">Live demo</text>
+</svg>
